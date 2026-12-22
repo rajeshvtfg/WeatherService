@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href = "{{url_for('static', filename='css/styles.css')}}" rel="stylesheet"/>
+    <title>{{name}} Weather</title>
+</head>
+<body>
+    <h1>{{name}} Weather</h1>
+
+    <p>
+        {{status}} and {{temperature}}°C
+    </p>
+    <form action="/weather">
+        <input type="text" placeholder="city name" id="city"  name="city"/>
+        <button type="submit">submit</button>
+    </form>
+</body>
+</html>
